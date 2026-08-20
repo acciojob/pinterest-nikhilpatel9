@@ -1,1 +1,20 @@
 /*  your css code here. If applicable */
+.hero{
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+}
+.hero img{
+	width:600px;
+	height:200px;
+	object-fit: cover;
+}
+.hero div{
+	padding:20px;
+	justify-content:center;
+}
+.hero a{
+	color:white;
+	
+	background-color:red;
+}
